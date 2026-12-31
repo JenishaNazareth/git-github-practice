@@ -13,3 +13,14 @@ I'm passionate about software development and building practical applications. I
 ## My Goals
 
 To become a skilled software developer, strengthen my problem-solving abilities and gain experience building reliable and useful applications.
+
+## Projects
+
+### LexiFeedback
+An AI-powered English learning platform providing spoken English feedback, vocabulary enhancement and CEFR-based assessments.
+
+### RozKaam
+A full-stack web application featuring authentication, real-time communication and payment integration.
+
+### Amazon Price Tracker
+A Python Flask application designed to track product prices.
