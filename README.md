@@ -34,3 +34,7 @@ A Python Flask application designed to track product prices.
 - Problem Solving
 
 I'm always excited to learn, experiment and build something new.
+
+## Currently Learning
+
+I'm continuously improving my development skills through hands-on practice, personal projects and exploring new technologies.
