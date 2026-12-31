@@ -24,3 +24,13 @@ A full-stack web application featuring authentication, real-time communication a
 
 ### Amazon Price Tracker
 A Python Flask application designed to track product prices.
+
+## Areas of Interest
+
+- Software Development
+- Artificial Intelligence
+- Machine Learning
+- Full-Stack Development
+- Problem Solving
+
+I'm always excited to learn, experiment and build something new.
